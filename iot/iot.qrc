@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RCC>
+  <qresource prefix="/">
+    <file>assets/ai_purple.png</file>
+    <file>assets/down.png</file>
+    <file>assets/hcm_ute.png</file>
+    <file>assets/hum.png</file>
+    <file>assets/loc.png</file>
+    <file>assets/off.png</file>
+    <file>assets/on.png</file>
+    <file>assets/phong_khach.png</file>
+    <file>assets/dieu_hoa.png</file>
+    <file>assets/quat.png</file>
+    <file>assets/den.png</file>
+    <file>assets/may_hut_am.png</file>
+    <file>assets/reload.png</file>
+    <file>assets/reset.png</file>
+    <file>assets/send.png</file>
+    <file>assets/settings.png</file>
+    <file>assets/temp.png</file>
+    <file>assets/wx_clear.png</file>
+    <file>assets/wx_cloudy.png</file>
+    <file>assets/wx_part.png</file>
+    <file>assets/wx_partnight.png</file>
+    <file>assets/wx_showers.png</file>
+  </qresource>
+</RCC>
